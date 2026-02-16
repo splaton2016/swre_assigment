@@ -1,0 +1,24 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: Current File",
+            "type": "python",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "python": "C:\\DEVELOPMT\\swRe_26\\venv311\\Scripts\\python.exe"
+        }, 
+		{
+            "name": "PySpark: Current File",
+            "type": "python",
+            "request": "launch", 
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "python": "C:\\DEVELOPMT\\swRe_26\\venv311\\Scripts\\python.exe",
+            "env": {
+                "PYSPARK_PYTHON": "C:\\DEVELOPMT\\swRe_26\\venv311\\Scripts\\python.exe"
+            }
+        }
+    ]
+}
